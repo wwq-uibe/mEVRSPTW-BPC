@@ -1,4 +1,4 @@
-# Instances and Results: Enhanced Exact Solution of the Electric Vehicle Routing and Overnight Charging Scheduling Problem
+# Instances and Results: Exact Solution of Electric Vehicle Routing with Shared Depot Chargers by Deferred Charging Decisions
 
 This repository contains the instances and the computational results of the paper
 
