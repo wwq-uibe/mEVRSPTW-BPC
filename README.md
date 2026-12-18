@@ -2,7 +2,7 @@
 
 This repository contains the instances and the computational results of the paper
 
-> W. Wang. *Exact Solution of Electric Vehicle Routing with Shared Depot Chargers by Deferred Charging Decisions.* To be submitted.
+> *Exact Solution of Electric Vehicle Routing with Shared Depot Chargers by Deferred Charging Decisions.* To be submitted.
 
 The source code of the branch-price-and-cut algorithm will be added to this repository upon publication of the paper.
 
