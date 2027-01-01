@@ -79,6 +79,3 @@ For C101-60 and C101-70, the code reports an optimal solution, but the statistic
 - Yamín D, Desaulniers G, Mendoza JE (2024) The electric vehicle routing and overnight charging scheduling problem on a multigraph. https://doi.org/10.1287/ijoc.2023.0404.cd. Available at https://github.com/INFORMSJoC/2023.0404.
 - Yamín D, Desaulniers G, Mendoza JE (2025) The electric vehicle routing and overnight charging scheduling problem on a multigraph. *INFORMS Journal on Computing* 37(4):808–830.
 
-## Contact
-
-Weiquan Wang, Université Laval (weiquan.wang.1@ulaval.ca).
